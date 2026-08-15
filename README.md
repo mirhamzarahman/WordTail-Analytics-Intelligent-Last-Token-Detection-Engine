@@ -166,7 +166,7 @@ WordTail-Analytics/
 Clone the repository.
 
 ```bash
-git clone https://github.com/yourusername/WordTail-Analytics.git
+git clone https://github.com/mirhamzarahman/WordTail-Analytics.git
 ```
 
 Move into the project.
